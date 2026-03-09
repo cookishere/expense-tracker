@@ -1,5 +1,5 @@
 # Expense Tracker (Pending Project)
-Currently still learning about Streamlit, JSON and Pandas! Feedbacks are welcome.
+Currently still learning about Streamlit, JSON and Pandas to make the UI. <br><br> Feedbacks are welcome.
 
 -----------
 
